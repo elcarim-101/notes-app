@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Plus, Pencil, Trash2, Check, X } from 'lucide-react';
-import { getNotes, createNote, updateNote, deleteNote } from './services/noteService';
+import { getNotes, createNote, updateNote, deleteNote } from './services/noteService.js';
+
 import './App.css';
 
 export default function App() {
