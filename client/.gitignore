@@ -9,7 +9,6 @@ lerna-debug.log*
 
 node_modules
 dist
-.env
 dist-ssr
 *.local
 
@@ -25,3 +24,9 @@ dist-ssr
 *.sw?
 
 
+node_modules/
+**/node_modules/
+*.env
+dist/
+server/uploads/*
+!server/uploads/.gitkeep
